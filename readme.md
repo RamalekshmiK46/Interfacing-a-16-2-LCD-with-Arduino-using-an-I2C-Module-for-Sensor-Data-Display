@@ -27,7 +27,7 @@ To interface a **16×2 LCD display with Arduino using an I2C module** and displa
 - Arduino IDE
 - Arduino C/C++ programming language
 - LiquidCrystal_I2C library
-- DHT sensor library
+
 
 # Components
 
