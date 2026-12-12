@@ -10,7 +10,6 @@ To interface a **16×2 LCD display with Arduino using an I2C module** and displa
 - To understand the operation of a 16×2 LCD.
 - To interface the LCD with Arduino using an I2C module.
 - To reduce the number of GPIO pins required for LCD communication.
-- To read sensor data using Arduino.
 - To display the sensor readings on the LCD.
 
 # Hardware / Software Tools Required
@@ -38,34 +37,32 @@ To interface a **16×2 LCD display with Arduino using an I2C module** and displa
 ### I2C Communication
 ### Working Principle
 
-1. The DHT11 sensor measures temperature and humidity.
-2. Arduino reads the sensor values through the digital data pin.
-3. The Arduino processes the received sensor data.
-4. The processed values are sent to the LCD through the I2C interface.
-5. The LCD displays the temperature on one line.
-6. The humidity is displayed on the second line.
-7. The readings are periodically updated.
+
 
 # Arduino Program
 ```
+
 #include <Wire.h>
 #include <LiquidCrystal_I2C.h>
 
 LiquidCrystal_I2C lcd(0x27, 16, 2);
 
-void setup() {
+void setup()
+{
   lcd.init();
   lcd.backlight();
 
   lcd.setCursor(0, 0);
-  lcd.print("HELLO");
+  lcd.print("embedded system");
 
   lcd.setCursor(0, 1);
-  lcd.print("embedded system");
+  lcd.print("RAMALEKSHMI");
 }
 
-void loop() {
+void loop()
+{
 }
+
 ```
 
 # Observation
