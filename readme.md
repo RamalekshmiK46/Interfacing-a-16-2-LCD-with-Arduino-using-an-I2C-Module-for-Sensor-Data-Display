@@ -62,7 +62,7 @@ void setup() {
   lcd.print("HELLO");
 
   lcd.setCursor(0, 1);
-  lcd.print("SIRANJITH");
+  lcd.print("embedded system");
 }
 
 void loop() {
