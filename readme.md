@@ -15,7 +15,6 @@ To interface a **16×2 LCD display with Arduino using an I2C module** and displa
 
 # Hardware / Software Tools Required
 
-# Hardware
 
 - Arduino UNO
 - 16×2 LCD Display
@@ -71,7 +70,9 @@ void loop() {
 ```
 
 # Observation
-<img width="1254" height="974" alt="image" src="https://github.com/user-attachments/assets/9d633986-6ea7-4329-92b1-13747ff0c872" />
+<img width="463" height="708" alt="image" src="https://github.com/user-attachments/assets/ebf9b28d-6795-43cf-a7a5-8cb92513d181" />
+
+<img width="1265" height="802" alt="image" src="https://github.com/user-attachments/assets/e37ef224-8237-4dbb-8c4e-0d00757eaa27" />
 
 
 # Result
