@@ -1,4 +1,4 @@
-# EXP — INTERFACING A 16×2 LCD WITH ARDUINO USING AN I2C MODULE FOR SENSOR DATA DISPLAY
+# EXP — INTERFACING A 16×2 LCD WITH ARDUINO USING AN I2C MODULE  DISPLAY
 
 
 # AIM
@@ -19,7 +19,6 @@ To interface a **16×2 LCD display with Arduino using an I2C module** and displa
 - Arduino UNO
 - 16×2 LCD Display
 - I2C LCD Module (PCF8574-based)
-- DHT11 Temperature and Humidity Sensor
 - Breadboard
 - Jumper wires
 - USB cable
